@@ -4,7 +4,7 @@ Gives you a random pemon-related response (currently out of four responses)
 
 ## roles.py
 ### update_roles (/updateroles)
-Updates the roles of the user. Whether level packs are included on the user's profile depends on whether they indicated they want level packs, which is indicated with the togglepackroles command. The 
+Updates the roles of the user. Whether level packs are included on the user's profile depends on whether they indicated they want level packs, which is indicated with the togglepackroles command.
 
 ### toggle_pack_roles (/togglepackroles [preference])
 Toggles whether the user wants level pack roles on their profile.
